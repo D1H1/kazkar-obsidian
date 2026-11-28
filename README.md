@@ -30,7 +30,7 @@ Kazkar/
 
 Full walkthrough with screenshots: [kazkar.ai/documentation/obsidian-sync](https://kazkar.ai/documentation/obsidian-sync?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin).
 
-1. Sign in at [kazkar.ai](https://kazkar.ai/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin) with Discord. Every plan works, including Free.
+1. Sign in at [kazkar.ai](https://kazkar.ai/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin) with Discord. The plugin needs a Minimal, Plus or Guild plan ([pricing](https://kazkar.ai/#pricing)).
 2. Go to **Connections**, choose **Something else** and click **Create key & copy**.
 3. In Obsidian, open **Settings → Kazkar**, paste it (the whole connection URL is fine; the plugin picks out the key) and click **Test connection**.
 4. Run **Kazkar: Sync all campaigns** from the command palette, or click the scroll icon in the ribbon.
@@ -47,7 +47,7 @@ Optional: turn on **Sync on startup**, switch off campaigns you don't want, or c
 
 ## Privacy and network use
 
-- **Account required.** You need a Kazkar account (free plan available) and a personal API key.
+- **Account required.** You need a Kazkar account on a paid plan (from $6/month) and a personal API key.
 - **Network.** The plugin talks to `https://kazkar.ai/api/mcp` only, and only while a sync runs (manually, or at startup if you turn that on). It reads your campaigns, session recaps and lore. It never sends vault content to Kazkar.
 - **Key storage.** The key is kept in Obsidian's secret storage (the system keychain), not in the plugin's `data.json`, so it doesn't end up in vault backups or git.
 - **Players see what players can see.** The key carries your Kazkar permissions: a player gets the recaps and lore of campaigns they're in, and GM-only transcripts are never synced.
