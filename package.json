@@ -1,6 +1,6 @@
 {
   "name": "kazkar-obsidian",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sync your Kazkar TTRPG session recaps and lore wiki into your Obsidian vault.",
   "main": "main.js",
   "private": true,
