@@ -2,7 +2,7 @@
 
 Pull your tabletop RPG sessions out of [Kazkar](https://kazkar.ai/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin) and into your vault as linked notes: a chronicle for every session, plus a wiki page for every NPC, location, item and faction.
 
-[Kazkar](https://kazkar.ai/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin) is a Discord bot that records D&D and other TTRPG sessions and writes them up for Game Masters and players. This plugin brings that writing into Obsidian, so your campaign notes, your prep and the session record live in one graph.
+[Kazkar](https://kazkar.ai/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin) is an AI note taker for tabletop RPGs. The Discord bot records your session, writes the recap, and builds a campaign wiki of NPCs, places and factions. 10 free hours, then from $6 a month. This plugin brings that writing into Obsidian, so your campaign notes, your prep and the session record live in one graph.
 
 ## What you get
 
@@ -30,7 +30,7 @@ Kazkar/
 
 Full walkthrough with screenshots: [kazkar.ai/documentation/obsidian-sync](https://kazkar.ai/documentation/obsidian-sync?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin).
 
-1. Sign in at [kazkar.ai](https://kazkar.ai/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin) with Discord. The plugin needs a Minimal, Plus or Guild plan ([pricing](https://kazkar.ai/#pricing)).
+1. Sign in at [kazkar.ai](https://kazkar.ai/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian_plugin) with Discord. The plugin needs a Minimal, Plus or Guild plan ([pricing](https://kazkar.ai/pricing)).
 2. Go to **Connections**, choose **Something else** and click **Create key & copy**.
 3. In Obsidian, open **Settings → Kazkar**, paste it (the whole connection URL is fine; the plugin picks out the key) and click **Test connection**.
 4. Run **Kazkar: Sync all campaigns** from the command palette, or click the scroll icon in the ribbon.
